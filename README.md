@@ -48,6 +48,8 @@
 
 青森大学の国際交流プロジェクトとして、2026年の青森ねぶた祭23作品を6言語で紹介するWebガイドを開発しています。作品の絞り込み、会場案内、PWAによるオフライン閲覧に対応しています。
 
+[Webアプリを開く](https://880null.github.io/aomori-univ-nebuta-exchange-2026/)
+
 `TypeScript` `Next.js` `React` `Leaflet` `PWA` `GitHub Pages`
 
 ### [Rugby Analysis Support System](https://github.com/880null/2026-programming-workshop-rugby-analyzer)

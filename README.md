@@ -57,7 +57,3 @@
 ラグビーの試合中にプレーイベントとスコア推移を記録・分析するデスクトップアプリです。チーム・時間・フィールドゾーンごとの集計、ヒートマップ表示、CSV出力に対応しています。
 
 `Python` `PyQt6` `CSV`
-
-## Technologies used in my projects
-
-`Python` `PyQt6` `TypeScript` `Next.js` `React` `Leaflet` `GitHub Pages`
